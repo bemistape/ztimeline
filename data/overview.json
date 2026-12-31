@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-30T19:38:42.698161+00:00",
+  "generatedAt": "2026-12-31T06:35:53.216952+00:00",
   "stats": {
     "events": 504,
     "people": 344,
@@ -461,7 +461,7 @@
     }
   ],
   "freshness": {
-    "label": "Dec 30, 2026, 07:38 PM UTC",
+    "label": "Dec 31, 2026, 06:35 AM UTC",
     "syncMode": "delta"
   },
   "method": {
